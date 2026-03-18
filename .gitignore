@@ -1,0 +1,20 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# MediaPipe models (too big for Git LFS/Standard repo sometimes, but maybe keeping is fine if small)
+# models/gesture_recognizer.task
+
+# Project specific
+.python-version
+uv.lock
