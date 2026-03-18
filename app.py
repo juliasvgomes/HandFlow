@@ -5,6 +5,7 @@ from core.processor import GestureProcessor
 from core.utils import decode_image, encode_image
 
 app, rt = fast_app(hdrs=(
+    Meta(name="viewport", content="width=device-width, initial-scale=1.0"),
     Link(rel='stylesheet', href='/assets/style.css'),
     Script(src='/assets/script.js'),
 ))

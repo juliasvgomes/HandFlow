@@ -29,11 +29,18 @@ body {
 .app-container {
     max-width: 1440px;
     width: 100%;
-    padding: 2rem;
+    padding: 1rem;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2rem;
+    gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .app-container {
+        padding: 2rem;
+        gap: 2rem;
+    }
 }
 
 header {
@@ -42,7 +49,7 @@ header {
 }
 
 h1 {
-    font-size: 3rem;
+    font-size: 2rem;
     font-weight: 800;
     background: linear-gradient(to right, #818cf8, #34d399);
     -webkit-background-clip: text;
@@ -52,9 +59,21 @@ h1 {
     letter-spacing: -0.025em;
 }
 
+@media (min-width: 640px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+
 p.subtitle {
     color: #94a3b8;
-    font-size: 1.1rem;
+    font-size: 0.95rem;
+}
+
+@media (min-width: 640px) {
+    p.subtitle {
+        font-size: 1.1rem;
+    }
 }
 
 .main-content {
@@ -84,15 +103,23 @@ p.subtitle {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid var(--border);
-    border-radius: 24px;
-    padding: 1.5rem;
+    border-radius: 20px;
+    padding: 1rem;
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
     overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
     flex: 1;
-    min-width: 640px;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .vision-card {
+        padding: 1.5rem;
+        border-radius: 24px;
+        min-width: 640px;
+    }
 }
 
 /* Removed old display-container */
@@ -107,20 +134,29 @@ p.subtitle {
 
 .fps-badge {
     position: absolute;
-    top: 2rem;
-    right: 2rem;
+    top: 1rem;
+    right: 1rem;
     background: rgba(15, 23, 42, 0.8);
     backdrop-filter: blur(4px);
     border: 1px solid var(--border);
-    padding: 0.4rem 0.8rem;
+    padding: 0.3rem 0.6rem;
     border-radius: 99px;
-    font-size: 0.75rem;
+    font-size: 0.7rem;
     font-weight: 600;
     color: var(--secondary);
     font-family: monospace;
     z-index: 10;
     pointer-events: none;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+@media (min-width: 640px) {
+    .fps-badge {
+        top: 2rem;
+        right: 2rem;
+        padding: 0.4rem 0.8rem;
+        font-size: 0.75rem;
+    }
 }
 
 /* Removed old overlay positioning */
